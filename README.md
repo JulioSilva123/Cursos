@@ -44,6 +44,6 @@ Capacitar indivíduos e empresas a utilizarem a Inteligência Artificial não ap
 
 ---
 > [!TIP]
-> **Como usar**: Cada curso possui seu próprio arquivo `curriculum.md` com o roteiro completo de aulas e materiais. Comece explorando a pasta [CursoIA](file:///I:/Projetos/Cursos/CursoIA/curriculum.md).
+> **Como usar**: Cada curso possui seu próprio arquivo `curriculum.md` com o roteiro completo de aulas e materiais. Comece explorando a pasta [CursoIA](./CursoIA/curriculum.md).
 
-**Mantido por**: Júlio Silva 🎓🤖
+**Mantido por**: ProfessorIA 🎓🤖

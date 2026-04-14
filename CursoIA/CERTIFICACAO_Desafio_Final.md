@@ -2,7 +2,7 @@
 
 Bem-vindo ao seu teste final! Este documento é o seu **Workbook de Conclusão**. Para obter o seu certificado, você deve completar os desafios abaixo, aplicando tudo o que aprendeu nos 5 módulos do curso.
 
-![Troféu Mestre em IA](file:///i:/Projetos/Cursos/CursoIA/projeto_final/img/ai_master_trophy.png)
+![Troféu Mestre em IA](./projeto_final/img/ai_master_trophy.png)
 
 ---
 

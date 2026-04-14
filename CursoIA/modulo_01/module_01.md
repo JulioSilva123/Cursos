@@ -6,7 +6,7 @@ Bem-vindo! Prepare-se para olhar por baixo do capô da tecnologia mais revolucio
 
 ## 🏛️ Lição 1: O Estagiário Infinito
 
-![Estagiário Infinito](file:///i:/Projetos/Cursos/CursoIA/modulo_01/img/infinite_intern.png)
+![Estagiário Infinito](./img/infinite_intern.png)
 
 
 Imagine que você tem à sua disposição um estagiário que leu **quase todos os livros, artigos e códigos já escritos pela humanidade**. Ele é infinitamente rápido, nunca dorme e está louco para te ajudar.
@@ -19,7 +19,7 @@ Imagine que você tem à sua disposição um estagiário que leu **quase todos o
 
 ## 🏛️ Lição 2: A Fábrica de Peças (Tokens e o Algoritmo BPE)
 
-![Fábrica de Tokens](file:///i:/Projetos/Cursos/CursoIA/modulo_01/img/token_factory.png)
+![Fábrica de Tokens](./img/token_factory.png)
 
 
 A IA não vê palavras. Ela vê **Tokens**.
@@ -34,7 +34,7 @@ A IA não vê palavras. Ela vê **Tokens**.
 
 ## 🏛️ Lição 3: Milhares de Cérebros (O Poder das GPUs)
 
-![Exército de GPUs](file:///i:/Projetos/Cursos/CursoIA/modulo_01/img/gpu_army.png)
+![Exército de GPUs](./img/gpu_army.png)
 
 
 Por que a IA explodiu agora e não há 20 anos? Por causa das **GPUs** (Placas de Vídeo).
@@ -62,7 +62,7 @@ Para dominar o conceito de tokens, faça o seguinte teste:
 
 ## 🏛️ Lição 4: O Mapa Estelar (Embeddings e Vetores)
 
-![Mapa Estelar de Embeddings](file:///i:/Projetos/Cursos/CursoIA/modulo_01/img/star_map_embeddings.png)
+![Mapa Estelar de Embeddings](./img/star_map_embeddings.png)
 
 
 Como uma máquina entende que "Rei" está para "Homem" assim como "Rainha" está para "Mulher"?
@@ -75,7 +75,7 @@ Como uma máquina entende que "Rei" está para "Homem" assim como "Rainha" está
 
 ## 🏛️ Lição 5: A Probabilidade e o Perigo (Alucinações)
 
-![O Dado da Probabilidade](file:///i:/Projetos/Cursos/Docs/img/probability_dice.png)
+![O Dado da Probabilidade](./img/probability_dice.png)
 
 
 A IA é uma máquina de **previr o próximo passo**.
@@ -92,6 +92,21 @@ A IA é uma máquina de **previr o próximo passo**.
 Pense no "Mapa Estelar" da Lição 4. Se você escrever o prompt: **"Fale sobre o Sol"**, a IA pode ir para o bairro da **Astronomia** ou o bairro das **Praias/Férias**.
 
 **Pergunta**: Como você escreveria esse prompt para garantir que ela vá para o bairro da **Gastronomia**? (Dica: Pense em ovos ou churrasco!).
+
+---
+
+## 🏋️ Desafio de Fixação: Módulo 1
+
+Para dominar o conceito de tokens, faça o seguinte teste:
+
+1.  Acesse um simulador de tokens (como o da OpenAI ou o do Google AI Studio).
+2.  Digite a frase: *"A inteligência artificial é o novo eletricidade."*
+3.  **Responda para si mesmo**: 
+    *   Quantos tokens a IA gerou para essa frase?
+    *   O número de tokens foi maior ou menor que o número de palavras?
+    *   Consegue identificar uma palavra que foi "quebrada" ao meio (como 'eletricidade')?
+
+**Pulo do Gato**: Se você entender que paga por token e não por palavra, você escreverá prompts muito mais eficientes!
 
 ---
 > [!TIP]

@@ -6,7 +6,7 @@ Agora que você conhece as ferramentas e os custos, é hora de aprender a **"fal
 
 ## 🏛️ Lição 1: O Esqueleto do Prompt (Framework RTF)
 
-![Esqueleto do Prompt](file:///i:/Projetos/Cursos/CursoIA/modulo_03/img/skeleton_prompt.png)
+![Esqueleto do Prompt](./img/skeleton_prompt.png)
 
 A forma mais simples de garantir uma resposta excelente é seguir o esqueleto **RTF**:
 
@@ -23,7 +23,7 @@ A forma mais simples de garantir uma resposta excelente é seguir o esqueleto **
 
 ## 🏛️ Lição 2: Ensinando com Exemplos (Few-Shot)
 
-![Ensinando por Padrões](file:///i:/Projetos/Cursos/CursoIA/modulo_03/img/pattern_teacher.png)
+![Ensinando por Padrões](./img/pattern_teacher.png)
 
 Às vezes, explicar é difícil. Nesses casos, **mostre**. A técnica *Few-Shot* consiste em dar 2 ou 3 exemplos do que você quer antes de fazer o pedido real.
 
@@ -40,7 +40,7 @@ A forma mais simples de garantir uma resposta excelente é seguir o esqueleto **
 
 ## 🏛️ Lição 3: Pensando Passo a Passo (Chain-of-Thought)
 
-![Trilhos do Pensamento](file:///i:/Projetos/Cursos/CursoIA/modulo_03/img/thought_rails.png)
+![Trilhos do Pensamento](./img/thought_rails.png)
 
 A IA pode se perder em problemas complexos. Para evitar isso, peça para ela **raciocinar antes de responder**.
 
@@ -52,7 +52,7 @@ A IA pode se perder em problemas complexos. Para evitar isso, peça para ela **r
 
 ## 🏛️ Lição 4: O Guarda-Costas contra Alucinações
 
-![Fronteiras de Segurança](file:///i:/Projetos/Cursos/CursoIA/modulo_03/img/security_boundaries.png)
+![Fronteiras de Segurança](./img/security_boundaries.png)
 
 IA inventa coisas (alucinações) quando se sente "pressionada" a dar uma resposta. Para evitar isso, crie trilhos de segurança.
 

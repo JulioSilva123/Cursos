@@ -6,7 +6,7 @@ A IA deixou de ser apenas um "chat" para se tornar uma **central de processament
 
 ## 🏛️ Lição 1: O Super Auditor (Contexto Gigante)
 
-![O Super Auditor](file:///i:/Projetos/Cursos/CursoIA/modulo_04/img/digital_auditor.png)
+![O Super Auditor](./img/digital_auditor.png)
 
 A maior vantagem do **Gemini 1.5 Pro** é a sua "janela de contexto" de até **2 milhões de tokens**. Isso significa que você pode:
 *   Subir **1.500 páginas de PDFs** (contas, contratos, livros) de uma só vez.
@@ -19,7 +19,7 @@ A maior vantagem do **Gemini 1.5 Pro** é a sua "janela de contexto" de até **2
 
 ## 🏛️ Lição 2: Olhos Digitais (Visão Computacional)
 
-![Olhos Digitais](file:///i:/Projetos/Cursos/CursoIA/modulo_04/img/digital_eyes.png)
+![Olhos Digitais](./img/digital_eyes.png)
 
 A IA agora "vê". Se você subir uma foto de um gráfico complexo, um print de um dashboard ou até uma foto de um quadro branco de uma reunião, ela consegue:
 1.  **Transformar imagem em texto**: Extrair dados de uma tabela fotografada.
@@ -30,7 +30,7 @@ A IA agora "vê". Se você subir uma foto de um gráfico complexo, um print de u
 
 ## 🏛️ Lição 3: O Artista de IA (Geração de Imagens)
 
-![Artista de IA](file:///i:/Projetos/Cursos/CursoIA/modulo_04/img/creative_spark.png)
+![Artista de IA](./img/creative_spark.png)
 
 Criar ativos visuais profissionais agora é uma questão de palavras:
 *   **Gemini (Imagen 3)**: Focado em fotorrealismo e velocidade. Ótimo para branding e apresentações corporativas.
@@ -42,7 +42,7 @@ Criar ativos visuais profissionais agora é uma questão de palavras:
 
 ## 🏛️ Lição 4: Seu Primeiro Agente (Automação)
 
-![Agente de Escritório](file:///i:/Projetos/Cursos/CursoIA/modulo_04/img/office_agent.png)
+![Agente de Escritório](./img/office_agent.png)
 
 Um **Agente** é uma IA configurada para realizar uma sequência de tarefas. 
 *   No ChatGPT, você pode criar um **GPT Personalizado** que já sabe como você gosta dos seus relatórios.

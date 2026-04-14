@@ -6,7 +6,7 @@ Parabéns por chegar até aqui! Este módulo final não é apenas sobre tecnolog
 
 ## 🏛️ Lição 1: O Cofre Digital (Privacidade)
 
-![Cofre Digital](file:///i:/Projetos/Cursos/CursoIA/modulo_05/img/digital_vault.png)
+![Cofre Digital](./img/digital_vault.png)
 
 A regra número 1 da IA corporativa é: **Dados são o novo petróleo**. Você deve proteger os seus.
 *   **Contas Gratuitas**: No ChatGPT ou Gemini gratuitos, seus dados podem ser usados para treinar as versões futuras da IA. Nunca envie senhas, CPFs ou estratégias sigilosas.
@@ -17,7 +17,7 @@ A regra número 1 da IA corporativa é: **Dados são o novo petróleo**. Você d
 
 ## 🏛️ Lição 2: O Espelho Distorcido (Viés e Ética)
 
-![Reflexo Distorcido](file:///i:/Projetos/Cursos/CursoIA/modulo_05/img/broken_reflection.png)
+![Reflexo Distorcido](./img/broken_reflection.png)
 
 A IA não é "dona da verdade". Ela é um espelho de toda a internet — e a internet tem preconceitos.
 *   **Viés Algorítmico**: Se a IA foi treinada com mais fotos de CEOs homens do que mulheres, ela pode sugerir que "CEO" é um cargo masculino. 
@@ -28,7 +28,7 @@ A IA não é "dona da verdade". Ela é um espelho de toda a internet — e a int
 
 ## 🏛️ Lição 3: Rumo à AGI (O Futuro)
 
-![O Caminho da Humanidade](file:///i:/Projetos/Cursos/CursoIA/modulo_05/img/human_path.png)
+![O Caminho da Humanidade](./img/human_path.png)
 
 Estamos vivendo a transição para a **AGI (Inteligência Artificial Geral)** — o momento em que a IA poderá realizar qualquer tarefa intelectual que um humano faz.
 *   **Agentes Autônomos**: No futuro próximo, você não dará ordens, você dará **objetivos**. "Organize minha viagem para o Japão com o melhor custo-benefício" — e a IA reserva voos, hotéis e cria o roteiro sozinha.
@@ -38,7 +38,7 @@ Estamos vivendo a transição para a **AGI (Inteligência Artificial Geral)** �
 
 ## 🎓 Encerramento: O Aprendiz Eterno
 
-![Graduação Final](file:///i:/Projetos/Cursos/CursoIA/modulo_05/img/final_graduation.png)
+![Graduação Final](./img/final_graduation.png)
 
 Este curso é apenas o começo. O segredo para não ser substituído pela IA é ser o **humano que sabe usá-la**. 
 
